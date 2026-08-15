@@ -1,0 +1,12 @@
+{
+  "name": "amazon-style-ecommerce",
+  "version": "1.0.0",
+  "description": "Amazon-style e-commerce website for DevOps project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
